@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local agent logs and experiment traces
+/logs/*
+!/logs/full-v2_summary.csv
+!/logs/full-v2_audit.csv
+!/logs/pruning_comparison.csv
+
+# Temporary sandbox workspace
+/sandbox_work/

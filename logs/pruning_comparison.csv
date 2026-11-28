@@ -1,0 +1,4 @@
+﻿mode,model_calls,tokens_in,tokens_cached,tokens_out,cost_usd,tool_calls,seconds,tests_passed,regression_detected,acceptance_passed,success
+off,12,70239,51284,2530,0.04073,15,33.56,True,True,True,True
+on,12,48989,0,1091,0.064094,14,19.75,True,False,False,False
+safe,12,70245,51411,2541,0.040646,15,31.81,False,True,False,False

@@ -1,0 +1,12 @@
+{
+  "list_files": "0ed72c1d1704a8e952689b6209ae64c8d0dcb0b17f7f0ce20a4d7eee256b6997",
+  "read_file": "1b8c9517454a406fb51bf7919daee007c2bd05eec255b2dd4a3838f0281d5209",
+  "search": "c202efddc94d13f49a80afc21cee85847570ac991593cb092c784ee4d0a0f6b1",
+  "replace_in_file": "6dfb5596b4bece5b0b92b71971f814bbeed212b7a3bf9f4da48bc2b11c493851",
+  "write_file": "3626d652ee5184fc1091a86f819197eb41cccaf79ae42f5477de190a9a5a5c26",
+  "run_tests": "e1f75e20abd6a6a5b7b1ff1324dd45c38d98cffcf4f7fb8426f298579b2274ca",
+  "diff": "e9b8eac230e8a987a0fae4bcdaaaae454f0eef3ed02316633fb0d9d8d8f2b0c4",
+  "changed_files": "bef4b33255524a03fe32e8a53685bb923ca2bf681c39cb3db092ed570a36001c",
+  "new_tests_on_original": "91aafc4d21133fbb7ed54ae091861ae405dfa85ce1b36a01d57da41eda8bd075",
+  "run_acceptance": "979725c1ae7fabfaed0813558f3f3ad107842b9e9a5d3890955c202ca8c0ce4b"
+}
