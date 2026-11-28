@@ -103,7 +103,7 @@ class SandboxMCP:
         self.ready.result(timeout)
         self.tools = self._run(self.session.list_tools()).tools
 
-    
+
     def _run_loop(self):
         asyncio.set_event_loop(self.loop)
 
