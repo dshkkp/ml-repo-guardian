@@ -103,9 +103,17 @@ class SandboxMCP:
         self.ready.result(timeout)
         self.tools = self._run(self.session.list_tools()).tools
 
+    
     def _run_loop(self):
         asyncio.set_event_loop(self.loop)
-        self.loop.run_forever()
+
+        try:
+            self.loop.run_forever()
+        finally:
+            self.loop.run_until_complete( self.loop.shutdown_asyncgens())
+            self.loop.run_until_complete(self.loop.shutdown_default_executor())
+            self.loop.close()
+
 
     async def _connect(self):
         self.stop = asyncio.Event()
